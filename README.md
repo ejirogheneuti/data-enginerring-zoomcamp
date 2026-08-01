@@ -1,2 +1,2 @@
-# data-enginerring-zoomcamp
+# data-engineering-zoomcamp
 workshop codespace
